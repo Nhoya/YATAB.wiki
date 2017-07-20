@@ -12,7 +12,6 @@ from modules.onjoin.nobots import nobots
 
 #bot token
 TOKEN='' #contains the BOT APIKEY
-WHITELIST = []
 
 #commands
 commands = [s0ng,pong,op,mode,ban,unban,help]
